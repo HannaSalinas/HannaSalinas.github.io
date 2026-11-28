@@ -10,7 +10,7 @@ Sitio personal de Hanna Salinas, desarrolladora de software. Se enfoca en backen
 
 - **Portada 3D** hecha con Three.js: un cuarto con escritorio, monitor que escribe código, letrero de neón y destellos rojos. El personaje está modelado a partir de una foto real; saluda al entrar y al hacer clic sobre él.
 - **Sobre mí** con experiencia, estudios y herramientas.
-- **Proyectos**: Terrall, Wanderbricks Lakehouse, TalentCorp HR Data Warehouse y análisis multivariado, más el sistema académico en MongoDB, LocalRent y la API de Terrall.
+- **Proyectos**: Terrall, Autos Colombia, Wanderbricks Lakehouse, TalentCorp HR Data Warehouse, riesgo de deserción con un modelo oculto de Markov y análisis multivariado, más el sistema académico en MongoDB, LocalRent y la API de Terrall.
 - **Open source**: contribuciones fusionadas en LibreDB Studio.
 - **Contacto** y CV descargable en PDF.
 
